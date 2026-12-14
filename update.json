@@ -1,9 +1,9 @@
 {
-    "versionCode":  2,
-    "versionName":  "1.0.1",
-    "url":  "ZilvAssistant-1.0.1.apk",
-    "size":  11318862,
-    "sha256":  "6a04981aca57424935e216f0de78b4bf975d7a7acc3f4df265ab42844c2e80f6",
-    "notes":  "首个正式签名版：设置页新增「检查更新」，支持签名校验，可直接在应用内下载安装。",
+    "versionCode":  3,
+    "versionName":  "1.0.2",
+    "url":  "ZilvAssistant-1.0.2.apk",
+    "size":  11318860,
+    "sha256":  "a082d206379db2ba90d9c3cfa9b95dd85ba2ad22432b2294efd9e60c5753f734",
+    "notes":  "修复应用内检查更新在部分网络下「连接超时」的问题：默认更新源改用国内可直连的 jsDelivr 线路（fastly 为主，gcore / testingcf 备用），并保留 GitHub Release / raw 兜底。",
     "publishedAt":  "2026-12-14"
 }
